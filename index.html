@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocery Store</title>
+  <link rel="icon" type="image/icon" href="images/check-yes-ok-icon-10.png">
+<!-- box icon link   -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <!-- Swiper link   -->
+   <link
+  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<!-- css link -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!--==================Header Section============
+      ===================================-->
+  <header class="header">
+    <!-- header logo -->
+    <a href="#" class="logo"><i class='bx bx-shopping-bag'></i> <span>Grocery</span> </a>
+    <!-- header nav -->
+    <nav class="navbar hide">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#products">Products</a>
+      <a href="#reciew">Review</a>
+      <a href="#blogs">Blogs</a>
+    </nav>
+    <!-- header button -->
+    <div class="icons">
+      <a class="bx bx-search-alt-2" id="searchBtn"></a>
+      <a class="bx bxs-cart-alt" id="shoppingCart"></a>
+      <a class="bx bxs-user" id="user"></a>  
+      <a class="bx bx-menu" id="menuBtn"></a>
+    </div>
+    <!-- search box -->
+    <form action="" class="search_form deactive">
+      <input type="search" id="search-box" placeholder="Search here........">
+      <label for="search-box" class="bx bx-search-alt-2"></label>
+    </form>
+    <!-- Shopping Cart -->
+    <div class="shopping_cart deactive">
+      <div class="box">
+          <img src="images/tomatoes.jpg" alt="">
+          <div class="content">
+            <h4>Tomato</h4>
+            <span class="price">$1.1/-</span>
+            <span class="quantity">KG</span>
+          </div>
+          <a href="#"><i class='bx bx-trash'></i></a>
+      </div>
+      <div class="box">
+          <img src="images/tomatoes.jpg" alt="">
+          <div class="content">
+            <h4>Tomato</h4>
+            <span class="price">$1.1</span>
+            <span class="quantity">KG</span>
+          </div>
+          <a href="#"><i class='bx bx-trash'></i></a>
+      </div>
+      <div class="box">
+          <img src="images/tomatoes.jpg" alt="">
+          <div class="content">
+            <h4>Tomato</h4>
+            <span class="price">$1.1</span>
+            <span class="quantity">KG</span>
+          </div>
+          <a href="#"><i class='bx bx-trash'></i></a>
+      </div>
+      <div class="shopping_cart_footer">
+        <h4>Total:-<span>$59.5/-</span></h4>
+        <button class="btn checkout">Checkout</button>
+      </div>
+    </div>
+    <!-- Login From -->
+    <form action="action" class="login-form deactive">
+      <h3>Login From</h3>
+      <input type="email" class="box" placeholder="Enter Your Email">
+      <input type="password" class="box" placeholder="Enter Your Email">
+      <p class="login-form-tag">Forgot password <a href="#">Click Hare</a></p>
+      <p class="login-form-tag">Don't have an account <a href="#">create now</a></p>
+      <input type="submit" class="login btn" value="Login Now">
+    </form>
+  </header>
+<!--==================Home Section============
+      ===================================-->
+  <section class="home" id="home">
+    <div class="home_background">
+      <!-- <img src="images/Grocery.jpg" alt=""> -->
+    </div>
+    <div class="content">
+      <div class="product home_product1">
+        <img src="images/home_product1.png" alt="">
+      </div>
+      <div class="home-content">
+        <h3>Fresh And <span>Organic</span> Product For You</h3>
+        <marquee behavior="loop" direction="left">Please click all the headericons</marquee>
+        <p>This website is made by Md. Mohibur Rahman. It was inspired by a youtube video.</p>
+        <button href="#" class="btn home_btn1">shop now</button>
+      </div>
+      <div class="product home_product2">
+        <img src="images/home_product2.jpg" alt="">
+      </div>
+    </div>
+  </section>
+<!--==================Feature Section============
+      ===================================-->
+  <section class="features" id="features">
+    <h1 class="features_heading polygon_heading"> Our <span>features</span></h1>
+
+    <div class="box_container">
+      <div class="box">
+        <img src="images/banana.jpg" alt="">
+        <h3>Fresh & Organic</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur, adipisicing elit. Laborum, culpa.</p>
+
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="box">
+        <img src="images/capsicum.jpg" alt="">
+        <h3>Fresh & Organic</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur, adipisicing elit. Laborum, culpa.</p>
+
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="box">
+        <img src="images/brinjal.jpg" alt="">
+        <h3>Fresh & Organic</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur, adipisicing elit. Laborum, culpa.</p>
+
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+<!--==================Product Section============
+      ===================================-->
+   <section class="product" id="product">
+        <h1 class="product_heading polygon_heading"> Our <span>Products</span></h1>
+        
+        <div class="product-slider-wrapper swiper">
+          <div class="product-list swiper-wrapper">
+            <div class="product-item swiper-slide">
+              <img src="images/banana.jpg" alt="" class="product-image">
+              <h1 class="product-name">Banana</h1>
+              <p class="product-star star">
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star-half' ></i>
+              </p>
+              <button class="product-button btn">Add to Chart</button>
+            </div>
+            <div class="product-item swiper-slide">
+              <img src="images/brinjal.jpg" alt="" class="product-image">
+              <h1 class="product-name">Brinjal</h1>
+              <p class="product-star star">
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star-half' ></i>
+              </p>
+              <button class="product-button btn">Add to Chart</button>
+            </div>
+            <div class="product-item swiper-slide">
+              <img src="images/potatoes.jpg" alt="" class="product-image">
+              <h1 class="product-name">Potato</h1>
+              <p class="product-star star">
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star-half' ></i>
+              </p>
+              <button class="product-button btn">Add to Chart</button>
+            </div>
+            <div class="product-item swiper-slide">
+              <img src="images/broccoli.png" alt="" class="product-image">
+              <h1 class="product-name">Broccoli</h1>
+              <p class="product-star star">
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star-half' ></i>
+              </p>
+              <button class="product-button btn">Add to Chart</button>
+            </div>
+            <div class="product-item swiper-slide">
+              <img src="images/capsicum.jpg" alt="" class="product-image">
+              <h1 class="product-name">Capsicum</h1>
+              <p class="product-star star">
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star-half' ></i>
+              </p>
+              <button class="product-button btn">Add to Chart</button>
+            </div>
+            <div class="product-item swiper-slide">
+              <img src="images/tomatoes.jpg" alt="" class="product-image">
+              <h1 class="product-name">Tomato</h1>
+              <p class="product-star star">
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star-half' ></i>
+              </p>
+              <button class="product-button btn">Add to Chart</button>
+            </div>
+            <div class="product-item swiper-slide">
+              <img src="images/Onion.jpg" alt="" class="product-image">
+              <h1 class="product-name">Onion</h1>
+              <p class="product-star star">
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star-half' ></i>
+              </p>
+              <button class="product-button btn">Add to Chart</button>
+            </div>
+            <div class="product-item swiper-slide">
+              <img src="images/Orange.png" alt="" class="product-image">
+              <h1 class="product-name">Orange</h1>
+              <p class="product-star star">
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star' ></i>
+                <i class='bx bxs-star-half' ></i>
+              </p>
+              <button class="product-button btn">Add to Chart</button>
+            </div>
+          </div>
+          <!-- If we need pagination -->
+          <div class="swiper-pagination"></div>
+
+          <!-- If we need navigation buttons -->
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </section>   
+<!--==================Categories Section============
+      ===================================-->
+  <section class="categories" id="categories">
+    <h1 class="categories_heading polygon_heading"> Product <span>Cetegories</span></h1>
+    <div class="box_container">
+      <div class="box">
+        <img src="images/Man-Shoe.png" alt="" class="categories-image">
+        <h1 class="categories-name">Footware</h1>
+        <p class="categories-offer">up to 50%</p>
+        <a href="#" type="button" class="categories-btn btn">Shop now</a>
+      </div>
+      <div class="box">
+        <img src="images/broccoli.png" alt="" class="categories-image">
+        <h1 class="categories-name">Vegetables</h1>
+        <p class="categories-offer">up to 50%</p>
+        <a href="#" type="button" class="categories-btn btn">Shop now</a>
+      </div>
+      <div class="box">
+        <img src="images/banana.jpg" alt="" class="categories-image">
+        <h1 class="categories-name">Fruits</h1>
+        <p class="categories-offer">up to 50%</p>
+        <a href="#" type="button" class="categories-btn btn">Shop now</a>
+      </div>
+      <div class="box">
+        <img src="images/Manwithsuit.jpg" alt="" class="categories-image">
+        <h1 class="categories-name">Clothes</h1>
+        <p class="categories-offer">up to 50%</p>
+        <a href="#" type="button" class="categories-btn btn">Shop now</a>
+      </div>
+    </div>    
+  </section>
+<!--==================Customer Section============
+      ===================================-->
+  <section class="customer">
+    <h1 class="customer_heading polygon_heading"> Customer <span>Review</span></h1>
+
+    <div class="customer-section-container box_container">
+      <div class="customer-section-box box">
+        <img src="images/img-1.jpg" alt="" class="custiomer-image">
+        <p class="customer-comment">Lorem ipsum dolor sit, amet, consectetur adipisicing elit. At, reprehenderit saepe doloremque fuga dignissimos rem id a dicta laborum corporis!</p>
+        <h1 class="customer-name">John Deo</h1>
+        <p class="Customer-section-review star">
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star-half' ></i>
+        </p>      
+      </div>
+      <div class="customer-section-box box">
+        <img src="images/img-2.jpg" alt="" class="custiomer-image">
+        <p class="customer-comment">Lorem ipsum dolor sit, amet, consectetur adipisicing elit. At, reprehenderit saepe doloremque fuga dignissimos rem id a dicta laborum corporis!</p>
+        <h1 class="customer-name">John Deo</h1>
+        <p class="Customer-section-review star">
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star-half' ></i>
+        </p>      
+      </div>
+      <div class="customer-section-box box">
+        <img src="images/img-3.jpg" alt="" class="custiomer-image">
+        <p class="customer-comment">Lorem ipsum dolor sit, amet, consectetur adipisicing elit. At, reprehenderit saepe doloremque fuga dignissimos rem id a dicta laborum corporis!</p>
+        <h1 class="customer-name">John Deo</h1>
+        <p class="Customer-section-review star">
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star' ></i>
+          <i class='bx bxs-star-half' ></i>
+        </p>      
+      </div>
+    </div>
+  </section>
+<!--==================Blog Section============
+      ======================================-->
+  <section class="blog" id="blog">
+    <h1 class="blog_section_heading polygon_heading"> Customer <span>Blog</span></h1>
+
+    <div class="blog_section_container">
+      <div class="blog_section_box">
+        <div class="blog_section_box_grid">
+          <img src="images/home_product1.png" alt="" class="blog_section_image">
+          <div class="blog_section_tags flex">
+            <div class="blog_section_tags_left flex">
+              <p><i class='bx bxs-user'></i></p>
+              <p>By User</p>
+            </div>
+            <div class="blog_section_tags_right flex">
+              <p><i class='bx bx-calendar' ></i></p>
+              <p>1st January 2025</p>
+            </div>
+          </div>
+        </div>
+        <div class="blog_section_box_text">
+          <h2 class="blog_section_box_text_heading">Fresh & Organic fruits and vegetables</h2>
+          <p class="blog_section_box_text_p">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et, esse</p>
+          <button class="blog_section_box_text_button btn">read more</button>
+        </div>
+      </div>
+      <div class="blog_section_box">
+        <div class="blog_section_box_grid">
+          <img src="images/home_product1.png" alt="" class="blog_section_image">
+          <div class="blog_section_tags flex">
+            <div class="blog_section_tags_left flex">
+              <p><i class='bx bxs-user'></i></p>
+              <p>By User</p>
+            </div>
+            <div class="blog_section_tags_right flex">
+              <p><i class='bx bx-calendar' ></i></p>
+              <p>1st January 2025</p>
+            </div>
+          </div>
+        </div>
+        <div class="blog_section_box_text">
+          <h2 class="blog_section_box_text_heading">Fresh & Organic fruits and vegetables</h2>
+          <p class="blog_section_box_text_p">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et, esse</p>
+          <button class="blog_section_box_text_button btn">read more</button>
+        </div>
+      </div>
+      <div class="blog_section_box">
+        <div class="blog_section_box_grid">
+          <img src="images/home_product1.png" alt="" class="blog_section_image">
+          <div class="blog_section_tags flex">
+            <div class="blog_section_tags_left flex">
+              <p><i class='bx bxs-user'></i></p>
+              <p>By User</p>
+            </div>
+            <div class="blog_section_tags_right flex">
+              <p><i class='bx bx-calendar' ></i></p>
+              <p>1st January 2025</p>
+            </div>
+          </div>
+        </div>
+        <div class="blog_section_box_text">
+          <h2 class="blog_section_box_text_heading">Fresh & Organic fruits and vegetables</h2>
+          <p class="blog_section_box_text_p">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et, esse</p>
+          <button class="blog_section_box_text_button btn">read more</button>
+        </div>
+      </div>
+    </div>   
+  </section>
+
+<!--==================Footer Section============
+      ==========================================-->
+  <section class="footer" id="footer">  
+    <h1 class="customer_heading polygon_heading"> Footer <span>Section</span></h1>
+
+    <div class="footer_container flex">
+      <div class="footer_section_box">
+        <h2>Garco <a href="#" class="icon_green"><i class='bx bx-shopping-bag'></i></a></h2>
+        <div class="garco_text">
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid nam ullam suscipit nihil?</p>
+        </div>
+        <div class="garco_icon">
+          <li><a href="#"><i class='bx bxl-facebook'></i></a></li>
+          <li><a href="#"><i class='bx bxl-twitter' ></i></a></li>
+          <li><a href="#"><i class='bx bxl-instagram' ></i></a></li>
+          <li><a href="#"><i class='bx bxl-linkedin-square' ></i></a></li>
+        </div>
+      </div>
+      <div class="footer_section_box">
+        <h2>Contact Info</h2>
+        <div class="footer_section_contact_box">
+          <ul>
+            <li><i class='bx bxs-phone'></i> <p>01991531517</p></li>
+            <li><i class='bx bxs-phone'></i> <p>01518942971</p></li>
+            <li><i class='bx bxl-gmail'></i> <p>mahiburrahman17@gmail.com</p></li>
+            <li><i class='bx bxs-map'></i> <p>Dhaka Bangladesh -- 1219</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_section_box">
+        <h2>Quick Links</h2>
+        <div class="link_box">
+          <ul>
+            <li><i class='bx bx-right-arrow-alt' ></i> <p>Home</p></li>
+            <li><i class='bx bx-right-arrow-alt' ></i> <p>Features</p></li>
+            <li><i class='bx bx-right-arrow-alt' ></i> <p>Products</p></li>
+            <li><i class='bx bx-right-arrow-alt' ></i> <p>Categories</p></li>
+            <li><i class='bx bx-right-arrow-alt' ></i> <p>Review</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_section_box">
+        <h2>News Letter</h2>
+        <div class="newsletter_box">
+          <p>Subscribe for lattest Updates</p>
+          <input type="text" value="Your email">
+          <a href="#" type="button" class="btn">Subscribe</a>        
+        </div>
+      </div>
+    </div>
+    
+  </section>
+<!--==================Java Script============
+      ===================================-->
+   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/style.js"></script>
+</body>
+</html>
